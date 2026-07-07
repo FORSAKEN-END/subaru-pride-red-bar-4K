@@ -1,0 +1,48 @@
+/* Fond Subaru Fire FULLSCREEN (méthode brute) */
+#app-mount::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: url("https://i.imgur.com/q7evtad.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* Rend TOUT Discord transparent */
+* {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+/* Overlay rouge feu */
+#app-mount::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(255, 0, 0, 0.40);
+  mix-blend-mode: multiply;
+  z-index: -1;
+}
+
+/* Bordures rouges globales */
+* {
+  border-color: #ff1a1a !important;
+}
+
+/* Bordures rouges pour les éléments Discord */
+.sidebar-1tnWFu,
+.chatContent-3KubbW,
+.container-2RRFHK,
+.membersWrap-3NUR2t,
+.scroller-3X7KbA,
+.content-1SgpWY,
+.guilds__2b93a,
+.wrapper__216eb,
+.panels-3wFtMD,
+.form-3gdLxP,
+.channelTextArea-1FufC0 {
+  border-color: #ff1a1a !important;
+}
